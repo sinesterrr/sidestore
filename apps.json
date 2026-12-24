@@ -7,6 +7,39 @@
   "iconURL": "https://raw.githubusercontent.com/sinesterrr/iBuilder/main/docs/assets/icon.png",
   "website": "https://github.com/sinesterrr/sidestore",
   "tintColor": "#EFB15A",
-  "apps": [],
+  "apps": [
+    {
+      "name": "iBuilder",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "developerName": "sinesterrr (fork of Absenti)",
+      "subtitle": "Switch games on iPhone",
+      "localizedDescription": "Personal fork of iBuilder by sinesterrr with a per-game Force iPhone rumble option: routes rumble to the iPhone Taptic Engine even when a controller advertises haptics it does not have (e.g. GameSir X5 Lite).\n\nBased on upstream iBuilder v0.2.7.\n\nNo game, firmware or key is included or downloaded. Use it only with your own games and prod.keys of your own console. Not affiliated with Nintendo or Apple.",
+      "iconURL": "https://raw.githubusercontent.com/sinesterrr/iBuilder/main/docs/assets/icon.png",
+      "tintColor": "#EFB15A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.2.8",
+          "buildVersion": "202612241845",
+          "date": "2026-12-24T18:51:08Z",
+          "localizedDescription": "Fork build 0.2.8 (upstream 0.2.7)\n\n- Per-game settings toggle: Force iPhone rumble / Forcer les vibrations de l'iPhone.\n- Based on Absenti/iBuilder upstream main.",
+          "downloadURL": "https://github.com/sinesterrr/iBuilder/releases/download/fork-v0.2.8/iBuilder-0.2.8.ipa",
+          "size": 113508446,
+          "sha256": "8117bf68e61886bbe7235b8346aa2d9d3ac292897286524f8bbd0f68674dc48c",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "iBuilderNX utilise le Bluetooth pour connecter les manettes Nintendo Switch 2 (Joy-Con 2 et Pro Controller 2).",
+          "NSLocalNetworkUsageDescription": "iBuilderNX utilise le réseau local pour le multijoueur local (trouver les autres joueurs sur le même Wi-Fi) et pour joindre le serveur de jeux HyperForge dont tu saisis l'adresse.",
+          "NSPhotoLibraryAddUsageDescription": "iBuilderNX enregistre dans Photos les captures et vidéos que tu prends depuis le menu du jeu. Il ne lit pas ta photothèque."
+        }
+      }
+    }
+  ],
   "news": []
 }

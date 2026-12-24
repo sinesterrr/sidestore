@@ -1,5 +1,7 @@
 # sinesterrr personal SideStore source
 
+<p align="center"><img src="icon.png" width="140" alt="SideStore icon"></p>
+
 One SideStore source listing both personal forks:
 
 - **iBuilder Fork** (`dev.ibuilder.app`) — Force iPhone rumble per game

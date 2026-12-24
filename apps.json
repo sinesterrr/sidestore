@@ -4,7 +4,7 @@
   "subtitle": "Personal iBuilder and Madeira forks with Force iPhone rumble",
   "description": "Personal SideStore source for sinesterrr's two forks: iBuilder (Nintendo Switch games on iPhone) and Madeira (Windows PC games on iPhone). Both include the Force iPhone rumble option for controllers that report haptics but have no vibration motors (e.g. GameSir X5 Lite). No game, firmware or key is included; use it only with your own games and keys.",
   "sourceURL": "https://raw.githubusercontent.com/sinesterrr/sidestore/main/apps.json",
-  "iconURL": "https://raw.githubusercontent.com/sinesterrr/iBuilder/main/docs/assets/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/sinesterrr/sidestore/main/icon.png",
   "website": "https://github.com/sinesterrr/sidestore",
   "tintColor": "#EFB15A",
   "apps": [

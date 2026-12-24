@@ -1,57 +1,12 @@
 {
   "name": "sinesterrr personal SideStore",
   "identifier": "com.sinesterrr.personal.source",
-  "subtitle": "Madeira + iBuilder forks with Force iPhone rumble",
+  "subtitle": "Personal iBuilder and Madeira forks with Force iPhone rumble",
   "description": "Personal SideStore source for sinesterrr's two forks: iBuilder (Nintendo Switch games on iPhone) and Madeira (Windows PC games on iPhone). Both include the Force iPhone rumble option for controllers that report haptics but have no vibration motors (e.g. GameSir X5 Lite). No game, firmware or key is included; use it only with your own games and keys.",
   "sourceURL": "https://raw.githubusercontent.com/sinesterrr/sidestore/main/apps.json",
   "iconURL": "https://raw.githubusercontent.com/sinesterrr/iBuilder/main/docs/assets/icon.png",
   "website": "https://github.com/sinesterrr/sidestore",
   "tintColor": "#EFB15A",
-  "apps": [
-    {
-      "name": "iBuilder Fork",
-      "bundleIdentifier": "dev.ibuilder.app",
-      "developerName": "sinesterrr (fork of Absenti)",
-      "subtitle": "iBuilder + force iPhone rumble",
-      "localizedDescription": "Personal fork of iBuilder with a per-game Force iPhone rumble setting that routes rumble to the iPhone Taptic Engine even when a controller advertises haptics it does not have.\n\nNo game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple.",
-      "iconURL": "https://raw.githubusercontent.com/sinesterrr/iBuilder/main/docs/assets/icon.png",
-      "tintColor": "#EFB15A",
-      "category": "utilities",
-      "versions": [],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.developer.kernel.increased-memory-limit"
-        ],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "iBuilderNX utilise le Bluetooth pour connecter les manettes Nintendo Switch 2 (Joy-Con 2 et Pro Controller 2).",
-          "NSLocalNetworkUsageDescription": "iBuilderNX utilise le réseau local pour le multijoueur local (trouver les autres joueurs sur le même Wi-Fi) et pour joindre le serveur de jeux HyperForge dont tu saisis l'adresse.",
-          "NSPhotoLibraryAddUsageDescription": "iBuilderNX enregistre dans Photos les captures et vidéos que tu prends depuis le menu du jeu. Il ne lit pas ta photothèque."
-        }
-      }
-    },
-    {
-      "name": "Madeira Fork",
-      "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "sinesterrr (fork of willfaust)",
-      "subtitle": "Madeira + force iPhone rumble",
-      "localizedDescription": "Personal fork of Madeira with a Force iPhone rumble setting: player 1 game rumble plays on the iPhone Taptic Engine instead of a controller that reports haptics but has no vibration motors (e.g. GameSir X5 Lite).\n\nMadeira runs Windows PC games on an iPhone with no jailbreak, using FEX-Emu, Wine and DXMT. Requires iOS 26 or later and JIT.\n\nNo game, firmware or key is included or downloaded. Fork of github.com/willfaust/Madeira.",
-      "iconURL": "https://raw.githubusercontent.com/sinesterrr/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "#A84B2F",
-      "category": "games",
-      "versions": [],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.developer.kernel.extended-virtual-addressing",
-          "com.apple.developer.kernel.increased-memory-limit",
-          "com.apple.security.cs.allow-jit",
-          "get-task-allow"
-        ],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down.",
-          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network."
-        }
-      }
-    }
-  ],
+  "apps": [],
   "news": []
 }

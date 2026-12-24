@@ -1,0 +1,82 @@
+name: Update SideStore source
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: true
+
+      - name: Merge per-fork SideStore sources
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import sys
+          import time
+          import urllib.request
+
+          path = pathlib.Path('apps.json')
+          current = json.loads(path.read_text())
+          sources = {
+              'dev.ibuilder.app': 'https://raw.githubusercontent.com/sinesterrr/iBuilder/sidestore/apps.json',
+              'com.willfaust.madeora': 'https://raw.githubusercontent.com/sinesterrr/Madeira/sidestore/apps.json',
+          }
+          by_id = {app['bundleIdentifier']: app for app in current.get('apps', [])}
+          for bundle_id, url in sources.items():
+              try:
+                  req = urllib.request.Request(
+                      f'{url}?t={int(time.time())}',
+                      headers={'Cache-Control': 'no-cache', 'User-Agent': 'sidestore-source-updater'},
+                  )
+                  with urllib.request.urlopen(req, timeout=45) as response:
+                      data = json.load(response)
+                  source_app = next(
+                      (app for app in data.get('apps', []) if app.get('bundleIdentifier') == bundle_id),
+                      None,
+                  )
+                  if not source_app:
+                      raise RuntimeError(f'no app with bundle id {bundle_id}')
+                  by_id[bundle_id] = source_app
+                  print(f"{bundle_id}: {len(source_app.get('versions', []))} version(s)")
+              except Exception as exc:
+                  print(f'WARNING: could not fetch {bundle_id}: {exc}', file=sys.stderr)
+                  if bundle_id not in by_id:
+                      raise
+          missing = [bundle_id for bundle_id in sources if bundle_id not in by_id]
+          if missing:
+              raise SystemExit(f'missing apps after merge: {missing}')
+          current['apps'] = [by_id[bundle_id] for bundle_id in sources]
+          path.write_text(json.dumps(current, indent=2, ensure_ascii=False) + '\n')
+          PY
+
+      - name: Commit apps.json when versions changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- apps.json; then
+            echo "apps.json already up to date"
+            exit 0
+          fi
+          git diff --stat -- apps.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add apps.json
+          git commit -m 'chore: refresh fork releases'
+          git push origin main

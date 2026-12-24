@@ -1,0 +1,22 @@
+# sinesterrr personal SideStore source
+
+One SideStore source listing both personal forks:
+
+- **iBuilder Fork** (`dev.ibuilder.app`) — Force iPhone rumble per game
+- **Madeira Fork** (`com.willfaust.madeora`) — Force iPhone rumble
+
+## Add in SideStore
+
+SideStore → Sources → `+` → paste:
+
+```
+https://raw.githubusercontent.com/sinesterrr/sidestore/main/apps.json
+```
+
+The workflow refreshes `apps.json` every 5 minutes from each fork's `sidestore`
+branch. The IPA downloads themselves stay on each fork's GitHub releases
+(`sinesterrr/iBuilder` and `sinesterrr/Madeira`); this repo only holds the
+combined SideStore catalog.
+
+No game, firmware or key is included. Not affiliated with Nintendo, Apple,
+Absenti, or willfaust.

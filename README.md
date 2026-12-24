@@ -14,7 +14,8 @@ https://raw.githubusercontent.com/sinesterrr/sidestore/main/apps.json
 ```
 
 The workflow refreshes `apps.json` every 5 minutes from each fork's `sidestore`
-branch. The IPA downloads themselves stay on each fork's GitHub releases
+branch, and each fork build also refreshes it directly when a new IPA is published.
+The IPA downloads themselves stay on each fork's GitHub releases
 (`sinesterrr/iBuilder` and `sinesterrr/Madeira`); this repo only holds the
 combined SideStore catalog.
 

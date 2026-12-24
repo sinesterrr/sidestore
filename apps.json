@@ -1,8 +1,8 @@
 {
   "name": "sinesterrr personal SideStore",
   "identifier": "com.sinesterrr.personal.source",
-  "subtitle": "Personal iBuilder and Madeira forks with Force iPhone rumble",
-  "description": "Personal SideStore source for sinesterrr's two forks: iBuilder (Nintendo Switch games on iPhone) and Madeira (Windows PC games on iPhone). Both include the Force iPhone rumble option for controllers that report haptics but have no vibration motors (e.g. GameSir X5 Lite). No game, firmware or key is included; use it only with your own games and keys.",
+  "subtitle": "Personal iBuilder, Madeira and Manic EMU forks with Force iPhone rumble",
+  "description": "Personal SideStore source for sinesterrr's three forks: iBuilder (Nintendo Switch games on iPhone), Madeira (Windows PC games on iPhone) and Manic EMU (all-in-one retro emulator, SideloadJIT iOS only). All include the Force iPhone rumble option for controllers that report haptics but have no vibration motors (e.g. GameSir X5 Lite). No game, firmware, BIOS or key is included; use it only with your own games, keys and backups.",
   "sourceURL": "https://raw.githubusercontent.com/sinesterrr/sidestore/main/apps.json",
   "iconURL": "https://raw.githubusercontent.com/sinesterrr/sidestore/main/icon.png",
   "website": "https://github.com/sinesterrr/sidestore",

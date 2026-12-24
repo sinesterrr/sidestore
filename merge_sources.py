@@ -72,6 +72,25 @@ SPECS = {
             'github.com/willfaust/Madeira.'
         ),
     },
+    'com.aoshuang.manicemu': {
+        'branch_url': 'https://raw.githubusercontent.com/sinesterrr/ManicEMU/sidestore/apps.json',
+        'version_url': 'https://raw.githubusercontent.com/sinesterrr/ManicEMU/main/ManicEmu/ManicEmu/Resources/Config-Base.xcconfig',
+        'version_re': r'APP_VERSION\s*=\s*"?([0-9]+(?:\.[0-9]+)+)"?',
+        'version_fallback': '2.1.0',
+        'name': 'Manic EMU',
+        'subtitle': 'All-in-one retro game emulator',
+        'developerName': 'sinesterrr (fork of Manic EMU)',
+        'description': lambda base: (
+            'Personal fork of Manic EMU by sinesterrr with the Force iPhone rumble '
+            'option: game rumble plays on the iPhone\'s Taptic Engine instead of a '
+            'controller that reports haptics but has no vibration motors (e.g. '
+            'GameSir X5 Lite).\n\n'
+            f'Based on upstream Manic EMU v{base}.\n\n'
+            'No games, BIOS or system files are included or downloaded. Use it only '
+            'with legally obtained backups of games you own. Fork of '
+            'github.com/Manic-EMU/ManicEMU (AGPL-3.0).'
+        ),
+    },
 }
 
 

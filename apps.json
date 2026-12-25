@@ -45,7 +45,7 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "developerName": "sinesterrr (fork of willfaust)",
       "subtitle": "Windows PC games on iPhone",
-      "localizedDescription": "Personal fork of Madeira by sinesterrr with the Force iPhone rumble option: player 1 game rumble plays on the iPhone Taptic Engine instead of a controller that reports haptics but has no vibration motors (e.g. GameSir X5 Lite).\n\nBased on upstream Madeira v0.3.4.\n\nMadeira runs Windows PC games on an iPhone with no jailbreak, using FEX-Emu, Wine and DXMT. Requires iOS 26 or later and JIT.\n\nNo game, firmware or key is included or downloaded. Fork of github.com/willfaust/Madeira.",
+      "localizedDescription": "Personal fork of Madeira by sinesterrr with the Force iPhone rumble option: player 1 game rumble plays on the iPhone Taptic Engine instead of a controller that reports haptics but has no vibration motors (e.g. GameSir X5 Lite).\n\nBased on upstream Madeira v0.3.6.\n\nMadeira runs Windows PC games on an iPhone with no jailbreak, using FEX-Emu, Wine and DXMT. Requires iOS 26 or later and JIT.\n\nNo game, firmware or key is included or downloaded. Fork of github.com/willfaust/Madeira.",
       "iconURL": "https://raw.githubusercontent.com/sinesterrr/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "#A84B2F",
       "category": "games",
@@ -71,6 +71,44 @@
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down.",
           "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network."
+        }
+      }
+    },
+    {
+      "name": "Manic EMU",
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "developerName": "sinesterrr (fork of Manic EMU)",
+      "subtitle": "All-in-one retro game emulator",
+      "localizedDescription": "Personal fork of Manic EMU by sinesterrr with the Force iPhone rumble option: game rumble plays on the iPhone's Taptic Engine instead of a controller that reports haptics but has no vibration motors (e.g. GameSir X5 Lite).\n\nBased on upstream Manic EMU v2.1.0.\n\nNo games, BIOS or system files are included or downloaded. Use it only with legally obtained backups of games you own. Fork of github.com/Manic-EMU/ManicEMU (AGPL-3.0).",
+      "iconURL": "https://raw.githubusercontent.com/sinesterrr/ManicEMU/main/ManicEmu/ManicEmu/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "#EFB15A",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "20101",
+          "date": "2026-12-25T04:34:56Z",
+          "localizedDescription": "Fork build 2.1.1 (upstream 2.1.0)\n\n- Global setting: Force iPhone rumble (Settings > Advanced).\n- Game rumble plays on the iPhone Taptic Engine instead of a controller that reports haptics without motors (e.g. GameSir X5 Lite).\n- Based on Manic EMU upstream main.",
+          "downloadURL": "https://github.com/sinesterrr/ManicEMU/releases/download/fork-v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "size": 322942527,
+          "sha256": "803b5be55758aedbf52988efc63d4fa79acdf6e2569635e55d3a65b8892af7c6",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.sustained-execution",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
+          "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
+          "NSLocalNetworkUsageDescription": "Manic EMU uses your local network to connect your iPhone, iPad and Apple TV, reach network shares, and find other players for online games.",
+          "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
+          "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
+          "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
         }
       }
     }

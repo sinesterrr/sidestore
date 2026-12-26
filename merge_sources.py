@@ -43,10 +43,10 @@ SPECS = {
         'subtitle': 'Switch games on iPhone',
         'developerName': 'sinesterrr (fork of Absenti)',
         'description': lambda base: (
+            f'Based on upstream iBuilder v{base}.\n\n'
             'Personal fork of iBuilder by sinesterrr with a per-game Force iPhone '
             'rumble option: routes rumble to the iPhone Taptic Engine even when a '
             'controller advertises haptics it does not have (e.g. GameSir X5 Lite).\n\n'
-            f'Based on upstream iBuilder v{base}.\n\n'
             'No game, firmware or key is included or downloaded. Use it only with '
             'your own games and prod.keys of your own console. Not affiliated with '
             'Nintendo or Apple.'
@@ -61,11 +61,11 @@ SPECS = {
         'subtitle': 'Windows PC games on iPhone',
         'developerName': 'sinesterrr (fork of willfaust)',
         'description': lambda base: (
+            f'Based on upstream Madeira v{base}.\n\n'
             'Personal fork of Madeira by sinesterrr with the Force iPhone rumble '
             'option: player 1 game rumble plays on the iPhone Taptic Engine instead of '
             'a controller that reports haptics but has no vibration motors (e.g. '
             'GameSir X5 Lite).\n\n'
-            f'Based on upstream Madeira v{base}.\n\n'
             'Madeira runs Windows PC games on an iPhone with no jailbreak, using '
             'FEX-Emu, Wine and DXMT. Requires iOS 26 or later and JIT.\n\n'
             'No game, firmware or key is included or downloaded. Fork of '
@@ -81,11 +81,11 @@ SPECS = {
         'subtitle': 'All-in-one retro game emulator',
         'developerName': 'sinesterrr (fork of Manic EMU)',
         'description': lambda base: (
+            f'Based on upstream Manic EMU v{base}.\n\n'
             'Personal fork of Manic EMU by sinesterrr with the Force iPhone rumble '
             'option: game rumble plays on the iPhone\'s Taptic Engine instead of a '
             'controller that reports haptics but has no vibration motors (e.g. '
             'GameSir X5 Lite).\n\n'
-            f'Based on upstream Manic EMU v{base}.\n\n'
             'No games, BIOS or system files are included or downloaded. Use it only '
             'with legally obtained backups of games you own. Fork of '
             'github.com/Manic-EMU/ManicEMU (AGPL-3.0).'

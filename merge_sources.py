@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Refresh the combined SideStore apps.json from both fork sidestore branches.
+"""Refresh the combined SideStore apps.json from the fork sidestore branches.
 
 Entries are included only when at least one version has a real downloadURL, so
 SideStore never shows an app entry without a downloadable IPA.  Display names are
-plain iBuilder / Madeira; fork details and the upstream base version are kept in
+plain Madeira / Manic EMU; fork details and the upstream base version are kept in
 localizedDescription.  Run from the root of this repository (writes ./apps.json).
 """
 import json
@@ -34,24 +34,6 @@ def base_version(url, pattern, fallback):
 
 
 SPECS = {
-    'dev.ibuilder.app': {
-        'branch_url': 'https://raw.githubusercontent.com/sinesterrr/iBuilder/sidestore/apps.json',
-        'version_url': 'https://raw.githubusercontent.com/sinesterrr/iBuilder/main/ios-app/project.yml',
-        'version_re': r'MARKETING_VERSION:\s*"?([0-9]+(?:\.[0-9]+)+)"?',
-        'version_fallback': '0.2.7',
-        'name': 'iBuilder',
-        'subtitle': 'Switch games on iPhone',
-        'developerName': 'sinesterrr (fork of Absenti)',
-        'description': lambda base: (
-            f'Based on upstream iBuilder v{base}.\n\n'
-            'Personal fork of iBuilder by sinesterrr with a per-game Force iPhone '
-            'rumble option: routes rumble to the iPhone Taptic Engine even when a '
-            'controller advertises haptics it does not have (e.g. GameSir X5 Lite).\n\n'
-            'No game, firmware or key is included or downloaded. Use it only with '
-            'your own games and prod.keys of your own console. Not affiliated with '
-            'Nintendo or Apple.'
-        ),
-    },
     'com.willfaust.madeora': {
         'branch_url': 'https://raw.githubusercontent.com/sinesterrr/Madeira/sidestore/apps.json',
         'version_url': 'https://raw.githubusercontent.com/sinesterrr/Madeira/main/app/Madeira.xcodeproj/project.pbxproj',

@@ -87,7 +87,7 @@
       "bundleIdentifier": "com.aoshuang.manicemu",
       "developerName": "sinesterrr (fork of Manic EMU)",
       "subtitle": "All-in-one retro game emulator",
-      "localizedDescription": "Based on upstream Manic EMU v2.1.0.\n\nPersonal fork of Manic EMU by sinesterrr with the Force iPhone rumble option: game rumble plays on the iPhone's Taptic Engine instead of a controller that reports haptics but has no vibration motors (e.g. GameSir X5 Lite).\n\nNo games, BIOS or system files are included or downloaded. Use it only with legally obtained backups of games you own. Fork of github.com/Manic-EMU/ManicEMU (AGPL-3.0).",
+      "localizedDescription": "Based on upstream Manic EMU v2.1.1.\n\nPersonal fork of Manic EMU by sinesterrr with the Force iPhone rumble option: game rumble plays on the iPhone's Taptic Engine instead of a controller that reports haptics but has no vibration motors (e.g. GameSir X5 Lite).\n\nNo games, BIOS or system files are included or downloaded. Use it only with legally obtained backups of games you own. Fork of github.com/Manic-EMU/ManicEMU (AGPL-3.0).",
       "iconURL": "https://raw.githubusercontent.com/sinesterrr/ManicEMU/main/ManicEmu/ManicEmu/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "#EFB15A",
       "category": "games",
